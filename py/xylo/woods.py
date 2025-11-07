@@ -99,3 +99,7 @@ oregon_pine = Wood.make_E_nu(E = 12.17e9, nu = 0.292, rho = 510)
 # E between 6e9 to 11e9, average 6.8e9? wood database claims 11e9, US forestry claims 10.8e9
 # poisson 0.372
 sitka_spruce = Wood.make_E_nu(E = 10.8e9, nu = 0.372, rho = 425)
+
+# Acoustical properties of wood
+# desire high specific modulus E'/rho, low internal friction
+# https://hal.science/hal-00808347v1/file/Acoustical_properties_wood_Bremaud.pdf

@@ -177,8 +177,8 @@ bass_partch = Just(784 / 4,
   mul(   0.50, {'D#3': 8/5})   | # 156.8Hz:  437x25, 566x33
   mul(   0.50, {'C#3': 16/11}) | # 142.54Hz: --X white mahogany 120x30x490
   mul(   0.50, {'A2':  8/7})   | # 112Hz:    --X blackbutt 136x33x640
-  mul(   0.50, {'G2':  1/1})   | # 98Hz:     554x25, 720x33
-  mul(   0.25, {'E2':  5/3})   | # 81.6Hz:   --/ oregon pine     515x35
+  mul(   0.50, {'G2':  1/1})   | # 98Hz:     554x25, 720x33, pinus radiata 430x40
+  mul(   0.25, {'E2':  5/3})   | # 81.6Hz:   --X oregon pine     515x35
   mul(   0.25, {'D2':  3/2})   | # 73.5Hz:   --X white mahogany? 830x33
   mul(   0.25, {'C2':  4/3})     # 65.3Hz:   --X reclaimed wharf? 680x25
 )
