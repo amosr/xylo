@@ -190,6 +190,6 @@ bass_partch = Just(784 / 4,
 # 142.54Hz: --X white mahogany 120x30x490
 # 112Hz:    --X blackbutt 136x33x640
 # 98Hz:     554x25, 720x33, 621x30
-# 81.6Hz:           789x33, 668x30
+# 81.6Hz:   --X oregon pine 515x35
 # 73.5Hz:   --X white mahog 702x30
 # 65.3Hz:   --X reclaimed wharf? 680x25
